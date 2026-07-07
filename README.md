@@ -1,70 +1,172 @@
-# Getting Started with Create React App
+#  Nike Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern **Nike-inspired e-commerce web application** built with React, featuring product browsing, authentication, state management with Redux, and a responsive user interface.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+##  Features
 
-### `npm start`
+###  Product Page
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Browse a collection of products
+- Interactive product cards
+- Product listing with clean UI
+- Real-time search functionality
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+###  Navbar
 
-### `npm test`
+- Fully responsive navigation bar
+- Easy navigation across different sections
+- Mobile-friendly design
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Sidebar
 
-### `npm run build`
+- Product category filtering
+- Accordion-based filter menu
+- Quick access to different product sections
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+###  Authentication
+- User Login
+- User Signup
+- User Profile management
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+###  Redux Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+State management powered by **Redux Toolkit**.
 
-### `npm run eject`
+Includes:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- User Store
+- Favorites (Wishlist)
+- Shopping Cart
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🛠️ Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- React.js
+- Redux Toolkit
+- React Router
+- JavaScript
+- HTML5
+- CSS3
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📁 Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+src/
+│
+├── components/
+├── pages/
+├── redux/
+│   ├── slices/
+│   └── store.js
+├── assets/
+├── utils/
+├── App.jsx
+└── main.jsx
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+##  Installation
 
-### Analyzing the Bundle Size
+Clone the repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/your-username/nike-clone.git
+```
 
-### Making a Progressive Web App
+Navigate to the project directory
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+cd nike-clone
+```
 
-### Advanced Configuration
+Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm install
+```
 
-### Deployment
+Start the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm run dev
+```
 
-### `npm run build` fails to minify
+The application will be available at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+http://localhost:5173
+```
+
+---
+
+##  Features Overview
+
+- Responsive Nike-inspired UI
+- Product Search
+- Category Filters
+- Accordion Sidebar
+- Authentication System
+- User Profile
+- Shopping Cart
+- Favorites/Wishlist
+- Redux State Management
+
+---
+
+##  Future Improvements
+
+- Product Details Page
+- Order History
+- Checkout Flow
+- Payment Gateway Integration
+- Dark Mode
+- Product Reviews & Ratings
+- Backend Integration
+- Admin Dashboard
+
+---
+
+##  Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+##  License
+
+This project is intended for **educational and portfolio purposes only**.
+
+Nike®, its logo, and related trademarks are the property of **Nike, Inc.** This project is **not affiliated with or endorsed by Nike**.
+
+---
+
+##  Author
+
+Developed with ❤️ by **Anupam Gupta**

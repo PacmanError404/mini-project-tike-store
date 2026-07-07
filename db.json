@@ -1,0 +1,184 @@
+{
+    "sampleData":[
+        {
+    "id":1,
+    "name":"Jordan Trunner LX",
+    "description":"Nike Jordan LX Women's Shoes",
+    "category":"Jordan",
+    "price":11895,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HQ2164-200_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":2,
+    "name":"Nike Shox TL",
+    "description":"Women's Shoes",
+    "category":"Walking",
+    "price":15995,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-AR3566-002_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":3,
+    "name":"Nike Flex Train",
+    "description":"Women's Workout Shoes",
+    "category":"Jordan",
+    "price":13295,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HV9981-601_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":4,
+    "name":"Nike Vomero 18",
+    "description":"Women's Roadrunning Shoes",
+    "category":"Running",
+    "price":11895,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HM6804-115_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":5,
+    "name":"Nike Air Max 95 Big Bubble",
+    "description":"Women's Shoes",
+    "category":"Jordan",
+    "price":15995,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IB6396-600_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":6,
+    "name":"Nike Court Vision Low Next Nature",
+    "description":"Women's Shoes",
+    "category":"Running",
+    "price":4995,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-DH3158-003_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":7,
+    "name":"Nike Flex Train",
+    "description":"Women's Workout Shoes",
+    "category":"Running",
+    "price":4796,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HV9981-120_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":8,
+    "name":"Nike Gamma Force",
+    "description":"Women's Shoes",
+    "category":"Running",
+    "price":8495,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-DX9176-124_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":9,
+    "name":"Nike Quest 6",
+    "description":"Women's Roadrunning Shoes",
+    "category":"Running",
+    "price":5676,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-DX9176-124_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":10,
+    "name":"Nike Calm Elevation",
+    "description":"Women's Slides",
+    "category":"Running",
+    "price":3756,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HJ5601-502_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":11,
+    "name":"Nike Dunk Low",
+    "description":"Women's Roadrunning Shoes",
+    "category":"Running",
+    "price":9695,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IM6572-104_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":12,
+    "name":"Nike Promina",
+    "description":"Women's Walking Shoes",
+    "category":"Lifestyle",
+    "price":4995,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-FV6343-002_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":13,
+    "name":"Nike Run Defy",
+    "description":"Women's Running Shoes",
+    "category":"Lifestyle",
+    "price":3196,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IM7529-101_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":14,
+    "name":"Nike Court Heritage",
+    "description":"Women's Lifestyle Shoes",
+    "category":"LifeStyle",
+    "price":6495,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HM9593-107_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":15,
+    "name":"Nike Structure Plus",
+    "description":"Women's Running Shoes",
+    "category":"Running",
+    "price":14995,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HQ3049-100_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":16,
+    "name":"Nike Pegasus 42",
+    "description":"Women's Shoes",
+    "category":"Walking",
+    "price":12999,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-IB1881-600_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":17,
+    "name":"Nike Free Mitcom",
+    "description":"Women's Walking Shoes",
+    "category":"Walking",
+    "price":11295,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-II7406-005_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":18,
+    "name":"Nike Vomero 18",
+    "description":"Women's Shoes",
+    "category":"Walking",
+    "price":13295,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HM6804-606_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":19,
+    "name":"Nike Winflow 72",
+    "description":"Women's Roadrunning Shoes",
+    "category":"Running",
+    "price":8096,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HV9273-100_1.jpg?rnd=20200526195200&tr=w-900"
+},
+{
+    "id":20,
+    "name":"Nike Masala",
+    "description":"Women's Shoes",
+    "category":"Walking",
+    "price":11895,
+    "isFavourite":false,
+    "image":"https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-HM9593-501_1.jpg?rnd=20200526195200&tr=w-900"
+}
+    ]
+}
